@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+#
+echo "Installing skhd..."
+brew tap koekeishiya/formulae
+brew install koekeishiya/formulae/skhd
+
+# Verify skhd installation
+if brew list skhd &> /dev/null; then
+    echo "skhd installed successfully!"
+else
+    echo "Failed to install skhd."
+fi
